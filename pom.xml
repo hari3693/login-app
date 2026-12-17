@@ -1,5 +1,4 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
@@ -16,18 +15,15 @@
     <name>Java Hello World Web Application</name>
     <description>Modern Java Maven Web Application</description>
 
-    <!-- Project Properties -->
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>17</maven.compiler.release>
-
         <junit.version>6.1.3</junit.version>
     </properties>
 
-    <!-- Dependencies -->
     <dependencies>
 
-        <!-- JUnit 6 for Unit Testing -->
+        <!-- JUnit 6 -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
@@ -37,14 +33,12 @@
 
     </dependencies>
 
-    <!-- Build Configuration -->
     <build>
-
         <finalName>java-hello-world</finalName>
 
         <plugins>
 
-            <!-- Java Compiler Plugin -->
+            <!-- Maven Compiler -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -54,14 +48,14 @@
                 </configuration>
             </plugin>
 
-            <!-- Maven Surefire Plugin: Runs Unit Tests -->
+            <!-- Maven Surefire -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.6.1</version>
             </plugin>
 
-            <!-- Maven WAR Plugin: Generates WAR File -->
+            <!-- Maven WAR -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-war-plugin</artifactId>
@@ -72,7 +66,6 @@
             </plugin>
 
         </plugins>
-
     </build>
 
 </project>
