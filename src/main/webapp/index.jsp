@@ -2,84 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Apex Institute of Technology | B.Tech Portal v2.2</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;family=Playfair+Display:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
-      color: #1e293b;
-      background-color: #f8fafc;
-      line-height: 1.65;
-    }
-    h1, h2, h3, h4, .logo {
-      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
-      letter-spacing: -0.01em;
-    }
-    button, input, select { font-family: inherit; }
-
-    .announcement-bar {
-      background: #059669;
-      color: #ffffff;
-      text-align: center;
-      padding: 9px 16px;
-      font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
-      font-size: 0.8rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-    }
-
-    header {
-      background: #064e3b;
-      color: #ffffff;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
-    }
-    .nav-container {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.38rem;
-      font-weight: 700;
-      color: #ffffff;
-      text-decoration: none;
-    }
-    nav ul { list-style: none; display: flex; gap: 24px; flex-wrap: wrap; }
-    nav a {
-      color: #d1fae5;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 0.92rem;
-      letter-spacing: 0.02em;
-      transition: color 0.2s;
-    }
-    nav a:hover { color: #34d399; }
-
-    .hero {
-      background: linear-gradient(135deg, #022c22 0%, #065f46 55%, #0d9488 100%);
-      color: #ffffff;
-      padding: 88px 24px;
-      text-align: center;
-    }
-    .hero-content { max-width: 840px; margin: 0 auto; }
-    .badge {
-      display: inline-block;
-      background: rgba(52, 211, 153, 0.2);
-      color: #6ee7b7;
-      border: 1px solid rgba(110, 231, 183, 0.4
+  <title>Apex Institute of Technology | v2.3</title>
+</head>
+<body style="margin:0; font-family:Arial,sans-serif; background:#064e3b; color:#fff; text-align:center; padding:80px 20px;">
+  <p style="display:inline-block; background:#34d399; color:#022c22; padding:6px 14px; border-radius:20px; font-weight:bold; font-size:13px;">BUILD v2.3 LIVE</p>
+  <h1 style="font-size:40px; margin:20px 0 10px;">Apex Institute of Technology</h1>
+  <p style="font-size:18px; color:#d1fae5; margin-bottom:28px;">B.Tech Engineering Programs &bull; Admissions Open 2026&ndash;27</p>
+  <div style="display:inline-block; background:#059669; padding:16px 28px; border-radius:10px; font-size:15px;">
+    <strong>Departments:</strong> CSE &bull; AI &amp; DS &bull; ECE &bull; EEE &bull; ME &bull; CE
+  </div>
+  <p style="margin-top:40px; font-size:13px; color:#a7f3d0;">Auto-deployed via GitHub Webhook &rarr; Jenkins &rarr; Tomcat (/home)</p>
+</body>
+</html>
